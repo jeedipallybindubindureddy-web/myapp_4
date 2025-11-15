@@ -1,0 +1,230 @@
+{
+  "id": "ae86c4f1-61f3-44c6-82e8-2b7670259bdc",
+  "version": "2.0",
+  "name": "demo test",
+  "url": "http://www.calculator.com",
+  "tests": [{
+    "id": "67bb022d-6d3c-449e-b291-786df212f3a8",
+    "name": "d1",
+    "commands": [{
+      "id": "5794073b-a493-435e-bc89-1ef736772c0b",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a4e7aa89-dc4d-44ca-9bd9-c94e3111041f",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "653x509",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "22d09ad8-0fc4-4a4e-aea9-40e502a59572",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Advanced Scientific calculator (beta)",
+      "targets": [
+        ["linkText=Advanced Scientific calculator (beta)", "linkText"],
+        ["css=h3 > a", "css:finder"],
+        ["xpath=(//a[contains(text(),'Advanced Scientific calculator (beta)')])[2]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/newcalc')])[2]", "xpath:href"],
+        ["xpath=//h3/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "02523998-2edf-4a6b-99bf-58b1197f17af",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=calculator.com®",
+      "targets": [
+        ["linkText=calculator.com®", "linkText"],
+        ["css=.navbar-brand", "css:finder"],
+        ["xpath=//a[contains(@href, '/')]", "xpath:href"],
+        ["xpath=//a", "xpath:position"],
+        ["xpath=//a[contains(.,'calculator.com®')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "cb68c53d-6ac2-498e-b4dc-a4e6fed39a89",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=calculator.com®",
+      "targets": [
+        ["linkText=calculator.com®", "linkText"],
+        ["css=.navbar-brand", "css:finder"],
+        ["xpath=//a[contains(@href, '/')]", "xpath:href"],
+        ["xpath=//a", "xpath:position"],
+        ["xpath=//a[contains(.,'calculator.com®')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "09215943-7032-43f4-bfd8-79ffd3eafbbd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(17)",
+      "targets": [
+        ["css=.button:nth-child(17)", "css:finder"],
+        ["xpath=//input[@value='2']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[12]", "xpath:idRelative"],
+        ["xpath=//input[12]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d259cbb8-1962-4a9d-9220-7e942a034842",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(19)",
+      "targets": [
+        ["css=.button:nth-child(19)", "css:finder"],
+        ["xpath=//input[@value='+']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[14]", "xpath:idRelative"],
+        ["xpath=//input[14]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "405aa155-ab24-4f55-a479-57696b39a2b2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(18)",
+      "targets": [
+        ["css=.button:nth-child(18)", "css:finder"],
+        ["xpath=//input[@value='3']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[13]", "xpath:idRelative"],
+        ["xpath=//input[13]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a6aa7d27-808b-4ace-8883-ef442ad56b9c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.button:nth-child(18)",
+      "targets": [
+        ["css=.button:nth-child(18)", "css:finder"],
+        ["xpath=//input[@value='3']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[13]", "xpath:idRelative"],
+        ["xpath=//input[13]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4d5453cc-bb21-42ee-9aca-56dba42d9fe7",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.button:nth-child(18)",
+      "targets": [
+        ["css=.button:nth-child(18)", "css:finder"],
+        ["xpath=(//input[@value='3'])[2]", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[13]", "xpath:idRelative"],
+        ["xpath=//input[13]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "71c1357e-f38b-440e-9245-7c5c2201261e",
+      "comment": "",
+      "command": "click",
+      "target": "id=equals_btn",
+      "targets": [
+        ["id=equals_btn", "id"],
+        ["css=#equals_btn", "css:finder"],
+        ["xpath=//input[@id='equals_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[20]", "xpath:idRelative"],
+        ["xpath=//input[20]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b81e8bd-6363-42a1-ad04-d770c3895de1",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "id=equals_btn",
+      "targets": [
+        ["id=equals_btn", "id"],
+        ["css=#equals_btn", "css:finder"],
+        ["xpath=//input[@id='equals_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[20]", "xpath:idRelative"],
+        ["xpath=//input[20]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "24d53ae4-fa89-4b01-8592-6d3a8c0dcdd3",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "id=equals_btn",
+      "targets": [
+        ["id=equals_btn", "id"],
+        ["css=#equals_btn", "css:finder"],
+        ["xpath=//input[@id='equals_btn']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[20]", "xpath:idRelative"],
+        ["xpath=//input[20]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "880383d3-645a-4dc0-a350-9ddd92741d25",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button:nth-child(22)",
+      "targets": [
+        ["css=.button:nth-child(22)", "css:finder"],
+        ["xpath=//input[@value='AC']", "xpath:attributes"],
+        ["xpath=//div[@id='calcbuttons']/div[8]/input[16]", "xpath:idRelative"],
+        ["xpath=//input[16]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0949f0ec-aa31-4bf5-9b15-0dd49f13b3cc",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Percent calculator",
+      "targets": [
+        ["linkText=Percent calculator", "linkText"],
+        ["css=.col-sm:nth-child(1) > .cdc-pop-a", "css:finder"],
+        ["xpath=//a[contains(text(),'Percent calculator')]", "xpath:link"],
+        ["xpath=//div[@id='popular']/div/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/calculate/percentage/')]", "xpath:href"],
+        ["xpath=//div/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Percent calculator')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "16198763-d776-4852-b9b2-7e96f78ab857",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Perches to Square Meters and Square Feet Calculator",
+      "targets": [
+        ["linkText=Perches to Square Meters and Square Feet Calculator", "linkText"],
+        ["css=li:nth-child(4) > .dirlink", "css:finder"],
+        ["xpath=//a[contains(text(),'Perches to Square Meters and Square Feet Calculator')]", "xpath:link"],
+        ["xpath=//div[@id='calc_dir']/ul/li[4]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/calculate/perches')]", "xpath:href"],
+        ["xpath=//li[4]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Perches to Square Meters and Square Feet Calculator')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "dced87e8-87b8-4b5b-a7f0-0d6cee19d1db",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Pythagorean Theorem Calculator",
+      "targets": [
+        ["linkText=Pythagorean Theorem Calculator", "linkText"],
+        ["css=li:nth-child(6) > .dirlink", "css:finder"],
+        ["xpath=//a[contains(text(),'Pythagorean Theorem Calculator')]", "xpath:link"],
+        ["xpath=//div[@id='calc_dir']/ul/li[6]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/calculate/pythagorean-theorem')]", "xpath:href"],
+        ["xpath=//li[6]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Pythagorean Theorem Calculator')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "cf716a51-aab0-459e-9938-7ae7d3e986cd",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["67bb022d-6d3c-449e-b291-786df212f3a8"]
+  }],
+  "urls": ["http://www.calculator.com/"],
+  "plugins": []
+}
