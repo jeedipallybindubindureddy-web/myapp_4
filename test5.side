@@ -1,0 +1,21 @@
+{
+  "id": "150be573-9f48-43a4-81fa-e1bf712fa4aa",
+  "version": "2.0",
+  "name": "t55",
+  "url": "",
+  "tests": [{
+    "id": "bedb4bfa-a44c-4bf5-8a23-9bcde28455e9",
+    "name": "t55",
+    "commands": []
+  }],
+  "suites": [{
+    "id": "e47dddf2-119c-4f48-8743-74f35103b957",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["bedb4bfa-a44c-4bf5-8a23-9bcde28455e9"]
+  }],
+  "urls": [],
+  "plugins": []
+}
